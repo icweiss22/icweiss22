@@ -1,22 +1,14 @@
-### Hi there 👋, I'm Isaac Weiss!
+# Hi, I’m Isaac Weiss 👋
 
-I'm a budding software engineer with a knack for back-end development and a penchant for creating robust web solutions. My journey in tech began at Auburn University, where I honed my skills in a full-stack co-op, developing over 30 web applications that serve the Auburn community. I'm fluent in a symphony of programming languages, including C#, C++, Java, Python, Swift, and SQL, and I'm well-versed in the .NET ecosystem.
+I’m a backend software engineer based in New York City. **Python** is my first choice for new projects. I also build backend services in **Go** and am looking for roles where I can do more of that work.
 
-🔭 I’m currently polishing my skills in Entity Framework, LINQ, and Razor while pursuing my B.S. in Computer Science, with a minor in French and a concentration in Business.
+At Radiance Technologies, I’ve worked on HTTP APIs in Go, including health checks for services running on Kubernetes. I’ve also worked with Kafka, Helm, and Java with Spring Boot. Earlier, I helped build more than 30 web applications for the Auburn University community during a full-stack co-op.
 
-🌱 I’m on a continuous learning curve, currently diving deeper into the intricacies of back-end frameworks and database management systems.
+## Selected projects
 
-👯 I’m looking to collaborate on open-source projects and innovative web applications that challenge the status quo.
+- [Rubik’s Cube solver](https://github.com/icweiss22/RubiksCube) — A Python solver that tracks how each turn changes adjacent faces and solves the cube layer by layer. [See the solving sequence](https://github.com/icweiss22/RubiksCube/blob/main/rubik/view/solve.py).
+- [AI Treasure Hunter](https://github.com/icweiss22/AI-Treasure-Hunter) — A game agent that uses A* to navigate a changing map and stacks blocks to reach treasure on higher ground.
 
-💬 Ask me about my experience as a web developer, my time as an exchange student in France, or my role in orchestrating a 24-hour Hackathon!
+Outside of software, I play alto saxophone and explore NYC with my camera.
 
-📫 How to reach me: Drop me an email at weissic@icloud.com or visit my personal website at www.isaacweiss.dev for a deeper dive into my projects and experiences.
-
-⚡ Fun fact: When I'm not coding, I'm likely immersing myself in different cultures or learning a new language.
-
-🙋‍♂️ 𝗖𝗼𝗻𝗻𝗲𝗰𝘁 𝘄𝗶𝘁𝗵 𝗺𝗲:
-
-- LinkedIn - [Isaac Weiss](https://www.linkedin.com/in/icweiss22/)
-- GitHub - [icweiss22](https://github.com/icweiss22)
-- Leetcode - [Isaac Weiss](https://leetcode.com/icweiss22/)
-- Portfolio - Check out my [personal website](http://www.isaacweiss.dev) for more about my work and projects.
+[Email](mailto:weissic@icloud.com) · [LinkedIn](https://www.linkedin.com/in/icweiss22/) · [Portfolio](http://www.isaacweiss.dev) · [LeetCode](https://leetcode.com/icweiss22/)
